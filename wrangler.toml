@@ -1,0 +1,23 @@
+name = "snacks-report"
+main = "dist/_worker.js/index.js"
+compatibility_date = "2026-02-16"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+binding = "ASSETS"
+directory = "./dist"
+
+[observability]
+enabled = true
+
+[vars]
+LINKEDIN_REDIRECT_URI = "https://snacks.report/api/auth/callback"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "snacks-report-db"
+database_id = "placeholder-replace-after-creation"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "snacks-report-uploads"

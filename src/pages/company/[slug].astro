@@ -1,0 +1,31 @@
+---
+import Layout from "@/components/Layout.astro";
+import { CompanyProfile } from "@/components/CompanyProfile";
+
+const { slug } = Astro.params;
+
+if (!slug) {
+	return Astro.redirect("/search");
+}
+
+const res = await fetch(`${Astro.url.origin}/api/companies/${slug}`);
+
+if (!res.ok) {
+	return Astro.redirect("/search");
+}
+
+const data = await res.json();
+const { company, scores, recentReports } = data;
+---
+
+<Layout
+	title={`${company.name} — snacks.report`}
+	description={`Snack ratings and reviews for ${company.name}`}
+>
+	<CompanyProfile
+		client:load
+		company={company}
+		scores={scores}
+		recentReports={recentReports}
+	/>
+</Layout>

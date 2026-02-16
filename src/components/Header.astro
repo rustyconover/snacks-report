@@ -1,0 +1,29 @@
+---
+const user = Astro.locals.user;
+---
+
+<header class="border-b border-border bg-card sticky top-0 z-50">
+	<div class="container mx-auto px-4 max-w-5xl flex items-center justify-between h-16">
+		<a href="/" class="flex items-center gap-2 font-bold text-lg">
+			<span class="text-2xl">🍿</span>
+			<span>snacks.report</span>
+		</a>
+
+		<nav class="flex items-center gap-6 text-sm">
+			<a href="/feed" class="text-muted-foreground hover:text-foreground transition-colors">Feed</a>
+			<a href="/search" class="text-muted-foreground hover:text-foreground transition-colors">Search</a>
+			{user ? (
+				<>
+					<a href="/submit" class="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium hover:bg-primary/90 transition-colors">
+						Submit Report
+					</a>
+					<span class="text-muted-foreground">{user.handle}</span>
+				</>
+			) : (
+				<a href="/login" class="bg-primary text-primary-foreground px-4 py-2 rounded-md text-sm font-medium hover:bg-primary/90 transition-colors">
+					Sign In
+				</a>
+			)}
+		</nav>
+	</div>
+</header>

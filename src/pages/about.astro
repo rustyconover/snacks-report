@@ -1,0 +1,79 @@
+---
+import Layout from "@/components/Layout.astro";
+---
+
+<Layout title="About — snacks.report" description="Learn about our methodology, scoring system, and anonymity protections">
+	<div class="max-w-3xl mx-auto space-y-8">
+		<h1 class="text-4xl font-bold tracking-tight">About snacks.report</h1>
+
+		<p class="text-lg text-muted-foreground">
+			We believe office snacks matter. They're a window into company culture, priorities, and how much
+			a workplace values its people. snacks.report is an anonymous platform where employees can honestly
+			rate and review their office snack situation.
+		</p>
+
+		<section class="space-y-4">
+			<h2 class="text-2xl font-semibold">How It Works</h2>
+
+			<h3 class="text-xl font-semibold">Submitting Reports</h3>
+			<p class="leading-relaxed">
+				To submit a report, you need to sign in with LinkedIn. This helps us verify you're a real person
+				and prevents spam. However, once you submit a report, it's completely anonymous — no one can
+				trace it back to you.
+			</p>
+
+			<h3 class="text-xl font-semibold">The Scoring System</h3>
+			<p class="leading-relaxed">Each report includes ratings across eight key dimensions:</p>
+			<ul class="space-y-2 ml-6 list-disc">
+				<li><strong>Overall</strong> — Your overall impression of the snack program</li>
+				<li><strong>Variety</strong> — How diverse is the snack selection?</li>
+				<li><strong>Quality</strong> — Are they good snacks or bottom-tier vending machine fare?</li>
+				<li><strong>Stocking</strong> — Are snacks always stocked or constantly running out?</li>
+				<li><strong>Dietary Options</strong> — Are there options for dietary restrictions?</li>
+				<li><strong>Beverages</strong> — How's the drink game?</li>
+				<li><strong>Ambience</strong> — Is the break room a nice place to snack?</li>
+				<li><strong>Value</strong> — Are snacks free, subsidized, or overpriced?</li>
+			</ul>
+		</section>
+
+		<section class="space-y-4">
+			<h2 class="text-2xl font-semibold">Trust Tiers</h2>
+			<p class="leading-relaxed">To combat fake or spammy reports, we use a trust system:</p>
+			<ul class="space-y-2 ml-6 list-disc">
+				<li><strong>Basic</strong> — New accounts. Reports are weighted normally.</li>
+				<li><strong>Verified</strong> — Established accounts with consistent contributions.</li>
+				<li><strong>Trusted</strong> — Highly trusted accounts with quality track records.</li>
+			</ul>
+		</section>
+
+		<section class="space-y-4">
+			<h2 class="text-2xl font-semibold">Anonymity & Privacy</h2>
+
+			<p class="leading-relaxed">
+				When you sign in, we store a hashed version of your LinkedIn ID. We never store your name,
+				email, or profile information. Reports are <strong>never</strong> publicly linked to your identity.
+			</p>
+			<p class="leading-relaxed">
+				Even company admins can't see who submitted reports about their company.
+			</p>
+			<p class="leading-relaxed">
+				<strong>General rule:</strong> Don't include details in your review that would let someone
+				identify you in a small office or specific team.
+			</p>
+		</section>
+
+		<section class="space-y-4">
+			<h2 class="text-2xl font-semibold">Moderation</h2>
+			<p class="leading-relaxed">We review reports flagged as spam, fake, or abusive. Reports may be removed if they:</p>
+			<ul class="space-y-2 ml-6 list-disc">
+				<li>Contain false information</li>
+				<li>Include personal attacks or harassment</li>
+				<li>Appear to be spam or manipulation</li>
+			</ul>
+		</section>
+
+		<hr class="border-border" />
+
+		<p class="text-sm text-muted-foreground">Last updated: February 2026</p>
+	</div>
+</Layout>

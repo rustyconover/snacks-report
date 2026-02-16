@@ -1,0 +1,19 @@
+---
+import Layout from "@/components/Layout.astro";
+import { Feed } from "@/components/Feed";
+
+const user = Astro.locals.user;
+---
+
+<Layout title="Feed — snacks.report" description="Browse all office snack reviews and ratings">
+	<div class="space-y-6">
+		<div class="flex flex-col gap-2">
+			<h1 class="text-4xl font-bold tracking-tight">Snack Report Feed</h1>
+			<p class="text-muted-foreground text-lg">
+				Real-time anonymous reviews from offices around the world
+			</p>
+		</div>
+
+		<Feed client:load user={user} />
+	</div>
+</Layout>

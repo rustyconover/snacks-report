@@ -1,0 +1,39 @@
+---
+import Layout from "@/components/Layout.astro";
+import { ReportCard } from "@/components/ReportCard";
+
+const { id } = Astro.params;
+
+if (!id) {
+	return Astro.redirect("/feed");
+}
+
+const res = await fetch(`${Astro.url.origin}/api/reports/${id}`);
+
+if (!res.ok) {
+	return Astro.redirect("/feed");
+}
+
+const data = await res.json();
+const { report } = data;
+---
+
+<Layout title="Snack Report — snacks.report">
+	<div class="max-w-2xl mx-auto">
+		<div class="mb-6">
+			<a
+				href="/feed"
+				class="text-sm text-muted-foreground hover:text-foreground transition-colors"
+			>
+				&larr; Back to feed
+			</a>
+		</div>
+
+		<ReportCard
+			client:load
+			report={report}
+			photos={report.photos}
+			showFull={true}
+		/>
+	</div>
+</Layout>

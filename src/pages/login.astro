@@ -1,0 +1,56 @@
+---
+import Layout from "@/components/Layout.astro";
+import { LoginButton } from "@/components/LoginButton";
+
+const user = Astro.locals.user;
+
+// If already logged in, redirect to feed
+if (user) {
+	return Astro.redirect("/feed");
+}
+---
+
+<Layout title="Login — snacks.report" description="Sign in to submit anonymous snack reports">
+	<div class="max-w-lg mx-auto space-y-8 text-center">
+		<div class="space-y-4">
+			<h1 class="text-4xl font-bold tracking-tight">Welcome to snacks.report</h1>
+			<p class="text-muted-foreground text-lg">
+				Sign in to submit anonymous reviews of your office's snack game
+			</p>
+		</div>
+
+		<div class="bg-card border rounded-lg p-8 space-y-6">
+			<div class="space-y-3">
+				<h2 class="text-xl font-semibold">How it works</h2>
+				<ul class="text-left space-y-2 text-muted-foreground">
+					<li class="flex items-start gap-2">
+						<span class="text-primary font-bold">1.</span>
+						<span>Sign in with LinkedIn to verify you're a real person</span>
+					</li>
+					<li class="flex items-start gap-2">
+						<span class="text-primary font-bold">2.</span>
+						<span>Submit honest reviews of your office snacks</span>
+					</li>
+					<li class="flex items-start gap-2">
+						<span class="text-primary font-bold">3.</span>
+						<span>All reports are published anonymously — your identity stays private</span>
+					</li>
+				</ul>
+			</div>
+
+			<div class="pt-4">
+				<LoginButton client:load />
+			</div>
+
+			<p class="text-sm text-muted-foreground">
+				Your email is only used for authentication. Reports are never linked to your identity.
+			</p>
+		</div>
+
+		<div class="text-sm text-muted-foreground">
+			<a href="/about" class="underline hover:text-foreground transition-colors">
+				Learn more about our anonymity system
+			</a>
+		</div>
+	</div>
+</Layout>

@@ -1,0 +1,22 @@
+-- Seed ~20 well-known companies
+INSERT INTO companies (id, name, slug, domain, industry, size_band, verified, created_at, updated_at) VALUES
+  ('01HY0000000000000000000001', 'Google', 'google', 'google.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000002', 'Meta', 'meta', 'meta.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000003', 'Apple', 'apple', 'apple.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000004', 'Microsoft', 'microsoft', 'microsoft.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000005', 'Amazon', 'amazon', 'amazon.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000006', 'Netflix', 'netflix', 'netflix.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000007', 'Salesforce', 'salesforce', 'salesforce.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000008', 'Stripe', 'stripe', 'stripe.com', 'Fintech', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000009', 'Airbnb', 'airbnb', 'airbnb.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000010', 'Uber', 'uber', 'uber.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000011', 'Goldman Sachs', 'goldman-sachs', 'goldmansachs.com', 'Finance', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000012', 'JPMorgan Chase', 'jpmorgan-chase', 'jpmorganchase.com', 'Finance', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000013', 'Spotify', 'spotify', 'spotify.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000014', 'Figma', 'figma', 'figma.com', 'Technology', 'medium', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000015', 'OpenAI', 'openai', 'openai.com', 'AI', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000016', 'Anthropic', 'anthropic', 'anthropic.com', 'AI', 'medium', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000017', 'Tesla', 'tesla', 'tesla.com', 'Automotive', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000018', 'Nvidia', 'nvidia', 'nvidia.com', 'Technology', 'enterprise', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000019', 'Datadog', 'datadog', 'datadoghq.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z'),
+  ('01HY0000000000000000000020', 'Shopify', 'shopify', 'shopify.com', 'Technology', 'large', 1, '2026-01-01T00:00:00.000Z', '2026-01-01T00:00:00.000Z');

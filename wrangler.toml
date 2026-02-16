@@ -1,11 +1,7 @@
 name = "snacks-report"
-main = "dist/_worker.js/index.js"
+pages_build_output_dir = "./dist"
 compatibility_date = "2026-02-16"
-compatibility_flags = ["nodejs_compat"]
-
-[assets]
-binding = "ASSETS"
-directory = "./dist"
+compatibility_flags = ["nodejs_compat", "disable_nodejs_process_v2"]
 
 [observability]
 enabled = true
@@ -16,8 +12,8 @@ LINKEDIN_REDIRECT_URI = "https://snacks.report/api/auth/callback"
 [[d1_databases]]
 binding = "DB"
 database_name = "snacks-report-db"
-database_id = "placeholder-replace-after-creation"
+database_id = "8a4a4956-94b9-49da-b3b6-362f23b5f1ad"
 
 [[r2_buckets]]
 binding = "R2"
-bucket_name = "snacks-report-uploads"
+bucket_name = "snacks-report-photos"
